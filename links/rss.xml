@@ -10,6 +10,49 @@
 </image>
 
 <item>
+  <title>Summary of changes for December 2026</title>
+  <link>https://100r.ca/site/log.html#dec2026</link>
+  <guid isPermaLink='false'>log.html#dec2026</guid>
+  <pubDate>Sat, 02 Jan 2027 07:00:00 GMT</pubDate>
+  <dc:creator><![CDATA[Rek Bell]]></dc:creator>
+  <description>
+<![CDATA[<p>Hey everyone!</p><p>This is the list of all the changes we've done to our projects during the month of December.</p>
+
+<img src="../media/content/videos/december_2026.jpg" alt="a coat of arms featuring honking geese, a tree, an axe and arrows with the Latin Sin Flexion words Nos log pro Silv" loading="lazy" width="1200" height="679">
+
+<ul>
+  <li><b>Wiki</b>, added <a href="100r.ca/site/guestbook.html">guestbook</a>.</li>
+  <li><b><a href="https://100r.ca/site/computers_in_amber.html">Computers in Amber</a></b>, transcribed the Oredev talk (watch the <a href="https://www.youtube.com/watch?v=LctBimd4ewk" target="_blank">video</a>).</li>
+  <li><b><a href='https://compudanzas.itch.io/introduction-to-uxn-programming/devlog/1940920/version-105-up-to-date-examples' target='_blank'>Introduction to Uxn Programming</a></b>, Compudanzas's amazing Uxn book has been updated.</li>
+  <li><b><a href='https://kodsnack.se/740/' target='_blank'>Kodsnack</a></b>, Devine talked about esoteric software ideas on Kodsnack.</li>
+  <li><b><a href='https://hundredrabbits.itch.io/lorax' target='_blank'>Lorax</a></b>, we released a little tower-defense game where woodlings must protect a tree.</li>
+  <li><b><a href='https://rabbits.srht.site/decadv/' target='_blank'>Decadv</a></b>, Devine wrote daily devlogs for the month of December.</li>
+  <li><b><a href="https://100r.ca/site/rabbit_waves.html">rabbit waves</a></b>, released a page about <a href="https://rabbitwaves.ca/site/sound_signals.html" target="_blank">sound signals</a>.</li>
+  <li><b><a href="https://100r.ca/site/grimgrains.html">grimgrains</a></b>, released a recipe for <a href="https://grimgrains.com/site/tvp_meatballs.html" target="_blank">TVP meatballs</a>.</li>
+</ul>
+
+<p>What a busy year this has been for the rabbits. It seems as if many of the failure scenarios we happen to research have come to pass, all at once, over just a few months. If our business is tactics of digital resilience, business is booming!</p>
+
+<p>We were invited to share our experiences with students at home and abroad. Through these conversations, we've met people trying to bring about change, many of whom have become dear friends.</p>
+
+<p>Aboard Pino, we've replaced the <a href="../site/standing_rigging_replacement.html#mar2026" target="_blank">backstay</a>, the <a href="../site/standing_rigging_replacement.html#apr2026" target="_blank">headstay</a> and installed a new <a href="../site/headsail.html#apr2026" target="_blank">jib</a>. We've also rebuilt part of the galley and put a <a href="https://100r.ca/site/water_tank.html" target="_blank">105-litre water tank</a>, replacing the many portable tanks we used to carry. Hopefully, this will allow us to carry more drinking water, more safely.</p>
+
+<p>This year saw us spending a considerable amount of time sitting at the sewing machine, repairing clothes, making <a href="https://rabbits.srht.site/days/2026/01/18.html" target="_blank">backpacks</a> and <a href="https://rabbits.srht.site/days/2026/01/11.html" target="_blank">caps</a>, all in preparation to make a new mainsail cover this spring.</p>
+
+<p>We finally released <a href="https://100r.ca/site/no_bears_none">No Bears None</a> this year. A few months after the digital edition came out, the paperback arrived, and it came out so nice! <a href="https://100r.ca/site/busy_doing_nothing.html">Busy Doing Nothing</a> now has a shelf companion. Our next book will be <i>Turnip Complete</i>, a stand-alone implementation guide for the Uxn virtual machine and its devices.</p>
+
+<p>A lot has happened with Uxn in 2026. We released a few new emulators and, with the help of the community, made the current toolchain even more robust. The documentation has grown into a vast collection of tutorials, specifications and tests. Varvara has cooled by two kelvins. We also added <a href="https://wiki.xxiivv.com/site/pop2.html" target="_blank">POP-2</a> to the list of languages that can be compiled to Uxn.</p>
+
+<p><a href="https://100r.ca/site/rabbit_waves.html">Rabbit Waves</a> became a comic this year and the website has grown by 4 pages. We had a lot of fun diving into cryptography and COLREGS. We also experimented a lot with soybeans this year for <a href="https://100r.ca/site/grimgrains.html">Grimgrains</a>.</p>
+
+<p>We are excited for 2027! Here's to more art, sewing, cooking experiments, sailing, and esoteric software! By the way, we made a simple <a href="https://100r.ca/site/guestbook.ca">guestbook</a>, check it out!</p>
+
+<p><b>Book Club:</b> We are reading <i>Great Expectations</i> by Charles Dickens. Devine's favorite read of 2026 was Marguerite Yourcenar's Mémoires d'Hadrien, and Rek enjoyed Gustave Flaubert's Madame Bovary. As for movies, we loved La Bataille d'Alger.</p>
+]]>
+</description>
+</item>
+
+<item>
   <title>Summary of changes for November 2026</title>
   <link>https://100r.ca/site/log.html#nov2026</link>
   <guid isPermaLink='false'>log.html#nov2026</guid>
